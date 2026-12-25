@@ -16,9 +16,12 @@ menu:
 
 {{% blocks/lead %}}
 Kubernetes being an enterprise infrastructure, you should not use a version that is no longer maintained.
-KLTS maintains the versions that Kubernetes community drops officially. Simply upgrading to the KLTS patch
-version can enable you avoid bugs caused by newer official versions of Kubernetes, 
-no worry about introducing features that are not currently available, and your infrastructure based on Kubernetes will be more stable.
+KLTS maintains versions that the Kubernetes community has dropped and that are still inside a KLTS window.
+The current active set is 1.18, 1.23, and 1.26 through 1.34. The default window is 3 years after official EOL;
+1.18 is maintained through 2027 Q2, and 1.23 is maintained through the end of 2027.
+Full dates are on the <a href="/docs/maintenance-plan/">maintenance plan</a>.
+Simply upgrading to the KLTS patch version can help you stay on a known minor version
+without taking on features that are not yet ready for your environment.
 
 {{% /blocks/lead %}}
 
@@ -38,8 +41,9 @@ no worry about introducing features that are not currently available, and your i
 {{< blocks/section >}}
 
 <div class="col-12">
-  <h1 class="text-center">KLTS will maintain a release for at least two years after the official end of maintenance, 
-    to mainly patch CVE vulnerabilities and more serious bugs.</h1>
+  <h1 class="text-center">After official maintenance ends, KLTS maintains a release for 3 more years by default,
+    mainly to patch CVE vulnerabilities and more serious bugs.
+    1.18 and 1.23 are extended separately; see the <a href="/docs/maintenance-plan/">maintenance plan</a>.</h1>
 </div>
 
 {{< /blocks/section >}}
