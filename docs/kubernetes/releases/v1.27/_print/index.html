@@ -57,7 +57,7 @@ English
 </ul>
 </div>
 <div class="navbar-nav d-none d-lg-block">
-<input type=search class="form-control td-search-input" placeholder="&#xf002; Search this site…" aria-label="Search this site…" autocomplete=off data-offline-search-index-json-src=/offline-search-index.f642ad129e7a36242de47c987377cefc.json data-offline-search-base-href=/ data-offline-search-max-results=10>
+<input type=search class="form-control td-search-input" placeholder="&#xf002; Search this site…" aria-label="Search this site…" autocomplete=off data-offline-search-index-json-src=/offline-search-index.11b256d33d4876aa35f564c0052dc89b.json data-offline-search-base-href=/ data-offline-search-max-results=10>
 </div>
 </nav>
 </header>
@@ -80,15 +80,34 @@ This the multi-page printable view of this section.
 </div>
 <h1 class=title>v1.27</h1>
 <ul>
-<li>1: <a href=#pg-fda21ca1e43ddb1247cd236de38f6480>v1.27.16-lts.0</a></li>
-<li>2: <a href=#pg-7b4a0eea0fd07237473b991683b9d2b7>v1.27.16-lts.1</a></li>
-<li>3: <a href=#pg-8bed92b5b33eaa140b701e9caa51f945>v1.27.16-lts.2</a></li>
+<li>1: <a href=#pg-58552e1b807a4860b84d300bd6876581>v1.27.16-lts.3</a></li>
+<li>2: <a href=#pg-fda21ca1e43ddb1247cd236de38f6480>v1.27.16-lts.0</a></li>
+<li>3: <a href=#pg-7b4a0eea0fd07237473b991683b9d2b7>v1.27.16-lts.1</a></li>
+<li>4: <a href=#pg-8bed92b5b33eaa140b701e9caa51f945>v1.27.16-lts.2</a></li>
 </ul>
 <div class=content>
 </div>
 </div>
 <div class=td-content>
-<h1 id=pg-fda21ca1e43ddb1247cd236de38f6480>1 - v1.27.16-lts.0</h1>
+<h1 id=pg-58552e1b807a4860b84d300bd6876581>1 - v1.27.16-lts.3</h1>
+<p>This is the KLTS release for Kubernetes v1.27.16.</p>
+<h2 id=highlights>Highlights</h2>
+<ul>
+<li>Updates <code>v1.27.16-lts.2</code> with the 2026 CVE patchset. This line is built with Go 1.25.9.</li>
+<li>Fixes CVE-2026-126533, where crafted owner references can disclose the garbage collector service account token.</li>
+<li>Fixes CVE-2026-124275, a kube-apiserver data race in JSONPath <code>range</code> evaluation.</li>
+<li>Backports CVE-2026-2270, CVE-2026-76654, and CVE-2026-19444.</li>
+<li>Also carries earlier backports: CVE-2024-10220, CVE-2024-9042, CVE-2025-0426, CVE-2025-13281, CVE-2025-1767, CVE-2025-5187.</li>
+</ul>
+<h2 id=patch-chain>Patch chain</h2>
+<ul>
+<li>Base: <code>v1.27.16</code></li>
+<li>CI chain: <code>v1.27.16-ci</code></li>
+<li>Patches: <code>no-delete-images.1.24</code>, <code>fix-etcd-put-key.1.24</code>, <code>bump-go-1-25-9.1.27</code>, <code>fix-allocsperrun-parallel</code>, <code>fix-kubeadm-preflight-host-url-construction</code>, <code>fix-go1.25-compat.1.27</code>, <code>CVE-2024-10220</code>, <code>CVE-2024-9042</code>, <code>CVE-2025-0426</code>, <code>CVE-2025-13281</code>, <code>CVE-2025-1767</code>, <code>CVE-2025-5187</code>, <code>CVE-2026-126533.1.23</code>, <code>CVE-2026-124275</code>, <code>CVE-2026-2270.1.27</code>, <code>CVE-2026-76654</code>, <code>CVE-2026-19444</code></li>
+</ul>
+</div>
+<div class=td-content style=page-break-before:always>
+<h1 id=pg-fda21ca1e43ddb1247cd236de38f6480>2 - v1.27.16-lts.0</h1>
 <p>This is the first fixed release by KLTS for v1.27.16.</p>
 <h2 id=patches>Patches</h2>
 <ul>
@@ -96,7 +115,7 @@ This the multi-page printable view of this section.
 </ul>
 </div>
 <div class=td-content style=page-break-before:always>
-<h1 id=pg-7b4a0eea0fd07237473b991683b9d2b7>2 - v1.27.16-lts.1</h1>
+<h1 id=pg-7b4a0eea0fd07237473b991683b9d2b7>3 - v1.27.16-lts.1</h1>
 <p>This is the fixed release by KLTS for v1.27.16.</p>
 <h2 id=patches>Patches</h2>
 <ul>
@@ -104,7 +123,7 @@ This the multi-page printable view of this section.
 </ul>
 </div>
 <div class=td-content style=page-break-before:always>
-<h1 id=pg-8bed92b5b33eaa140b701e9caa51f945>3 - v1.27.16-lts.2</h1>
+<h1 id=pg-8bed92b5b33eaa140b701e9caa51f945>4 - v1.27.16-lts.2</h1>
 <p>This is the KLTS release for Kubernetes v1.27.16.</p>
 <h2 id=highlights>Highlights</h2>
 <ul>
