@@ -1,4 +1,208 @@
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>KLTS.io – KLTS.io</title><link>/</link><description>Recent content on KLTS.io</description><generator>Hugo -- gohugo.io</generator><atom:link href="/index.xml" rel="self" type="application/rss+xml"/><item><title>Blog: Latest KLTS Kubernetes LTS Releases (April 22, 2026)</title><link>/blog/2026/04/22/latest-klts-kubernetes-lts-releases-april-22-2026/</link><pubDate>Wed, 22 Apr 2026 00:00:00 +0000</pubDate><guid>/blog/2026/04/22/latest-klts-kubernetes-lts-releases-april-22-2026/</guid><description>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>KLTS.io – KLTS.io</title><link>/</link><description>Recent content on KLTS.io</description><generator>Hugo -- gohugo.io</generator><atom:link href="/index.xml" rel="self" type="application/rss+xml"/><item><title>Blog: KLTS Kubernetes LTS Releases and Maintenance Plan (December 25, 2026)</title><link>/blog/2026/12/25/klts-kubernetes-lts-releases-and-maintenance-plan-december-25-2026/</link><pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate><guid>/blog/2026/12/25/klts-kubernetes-lts-releases-and-maintenance-plan-december-25-2026/</guid><description>
+&lt;p>KLTS has published the December 2026 Kubernetes LTS patchset and updated the public maintenance plan. This post summarizes the current release set, the security fixes in this round, and the windows KLTS will keep through 2027 and beyond.&lt;/p>
+&lt;p>The latest artifacts are on &lt;a href="https://github.com/klts-io/kubernetes-lts/releases">GitHub Releases&lt;/a>. Dates, rules, and current patch versions are on the &lt;a href="/docs/maintenance-plan/">maintenance plan&lt;/a>.&lt;/p>
+&lt;h2 id="current-releases">Current releases&lt;/h2>
+&lt;p>As of 2026-12-24, KLTS actively maintains 11 minor versions. The default window is three years after official EOL. 1.18 and 1.23 are important versions with separately extended dates.&lt;/p>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Minor&lt;/th>
+&lt;th>Current KLTS release&lt;/th>
+&lt;th>KLTS end&lt;/th>
+&lt;th>Rule&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>1.34&lt;/td>
+&lt;td>&lt;a href="/docs/kubernetes/releases/v1.34/v1.34.13-lts.0/">v1.34.13-lts.0&lt;/a>&lt;/td>
+&lt;td>2029-10-27&lt;/td>
+&lt;td>Default 3 years&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>1.33&lt;/td>
+&lt;td>&lt;a href="/docs/kubernetes/releases/v1.33/v1.33.13-lts.0/">v1.33.13-lts.0&lt;/a>&lt;/td>
+&lt;td>2029-06-28&lt;/td>
+&lt;td>Default 3 years&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>1.32&lt;/td>
+&lt;td>&lt;a href="/docs/kubernetes/releases/v1.32/v1.32.13-lts.3/">v1.32.13-lts.3&lt;/a>&lt;/td>
+&lt;td>2029-02-28&lt;/td>
+&lt;td>Default 3 years&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>1.31&lt;/td>
+&lt;td>&lt;a href="/docs/kubernetes/releases/v1.31/v1.31.14-lts.3/">v1.31.14-lts.3&lt;/a>&lt;/td>
+&lt;td>2028-11-11&lt;/td>
+&lt;td>Default 3 years&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>1.30&lt;/td>
+&lt;td>&lt;a href="/docs/kubernetes/releases/v1.30/v1.30.14-lts.3/">v1.30.14-lts.3&lt;/a>&lt;/td>
+&lt;td>2028-07-15&lt;/td>
+&lt;td>Default 3 years&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>1.29&lt;/td>
+&lt;td>&lt;a href="/docs/kubernetes/releases/v1.29/v1.29.15-lts.3/">v1.29.15-lts.3&lt;/a>&lt;/td>
+&lt;td>2028-02-28&lt;/td>
+&lt;td>Default 3 years&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>1.28&lt;/td>
+&lt;td>&lt;a href="/docs/kubernetes/releases/v1.28/v1.28.15-lts.4/">v1.28.15-lts.4&lt;/a>&lt;/td>
+&lt;td>2027-10-22&lt;/td>
+&lt;td>Default 3 years&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>1.27&lt;/td>
+&lt;td>&lt;a href="/docs/kubernetes/releases/v1.27/v1.27.16-lts.3/">v1.27.16-lts.3&lt;/a>&lt;/td>
+&lt;td>2027-07-16&lt;/td>
+&lt;td>Default 3 years&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>1.26&lt;/td>
+&lt;td>&lt;a href="/docs/kubernetes/releases/v1.26/v1.26.15-lts.3/">v1.26.15-lts.3&lt;/a>&lt;/td>
+&lt;td>2027-02-28&lt;/td>
+&lt;td>Default 3 years&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>1.23&lt;/td>
+&lt;td>&lt;a href="/docs/kubernetes/releases/v1.23/v1.23.17-lts.3/">v1.23.17-lts.3&lt;/a>&lt;/td>
+&lt;td>2027-12-31&lt;/td>
+&lt;td>Extended important version&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>1.18&lt;/td>
+&lt;td>&lt;a href="/docs/kubernetes/releases/v1.18/v1.18.20-lts.4/">v1.18.20-lts.4&lt;/a>&lt;/td>
+&lt;td>2027-06-30&lt;/td>
+&lt;td>Important version, maintained through 2027 Q2&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;p>1.28 also keeps the &lt;a href="/docs/kubernetes/releases/v1.28/v1.28.15-lts.0/">v1.28.15-lts.0&lt;/a> release line. The active set matches the &lt;code>must: true&lt;/code> entries in &lt;a href="https://github.com/klts-io/kubernetes-lts/blob/main/releases.yml">&lt;code>releases.yml&lt;/code>&lt;/a>.&lt;/p>
+&lt;h2 id="what-shipped-in-december-2026">What shipped in December 2026&lt;/h2>
+&lt;p>The April 22, 2026 update covered 1.16 through 1.32. Since then, KLTS published the 2026 CVE patchset between December 22 and December 24, and added the first KLTS builds for 1.33 and 1.34.&lt;/p>
+&lt;h3 id="new-lines-133-and-134">New lines: 1.33 and 1.34&lt;/h3>
+&lt;ul>
+&lt;li>&lt;a href="/docs/kubernetes/releases/v1.33/v1.33.13-lts.0/">v1.33.13-lts.0&lt;/a> is the first KLTS release of the 1.33 line. It is built with Go 1.25.11, includes the CVE-2025-1767 gitRepo path check, and carries the 2026 CVE patchset.&lt;/li>
+&lt;li>&lt;a href="/docs/kubernetes/releases/v1.34/v1.34.13-lts.0/">v1.34.13-lts.0&lt;/a> is the first KLTS release of the 1.34 line. It is built with Go 1.26.10. Upstream v1.34.13 already contains CVE-2026-2270, CVE-2026-76654, and CVE-2026-19444; KLTS adds CVE-2025-1767, CVE-2026-126533, and CVE-2026-124275.&lt;/li>
+&lt;/ul>
+&lt;h3 id="refreshed-lines-still-in-the-window">Refreshed lines still in the window&lt;/h3>
+&lt;ul>
+&lt;li>1.32, 1.31, 1.30, and 1.29 moved to &lt;code>.lts.3&lt;/code> on top of the April builds. These lines remain on Go 1.25.9.&lt;/li>
+&lt;li>1.28 moved to &lt;a href="/docs/kubernetes/releases/v1.28/v1.28.15-lts.4/">v1.28.15-lts.4&lt;/a> and keeps the scheduler volume binding fix from the previous KLTS release.&lt;/li>
+&lt;li>1.27, 1.26, 1.23, and 1.18 received the same 2026 CVE patchset. 1.18 and 1.23 continue as the two extended important versions.&lt;/li>
+&lt;/ul>
+&lt;h3 id="security-fixes-in-this-round">Security fixes in this round&lt;/h3>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>CVE&lt;/th>
+&lt;th>Severity&lt;/th>
+&lt;th>What it affects&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>&lt;a href="/docs/kubernetes/patches/cve-2026-126533/">CVE-2026-126533&lt;/a>&lt;/td>
+&lt;td>High, CVSS 8.8&lt;/td>
+&lt;td>Crafted owner references can disclose the garbage collector service account token&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a href="/docs/kubernetes/patches/cve-2026-124275/">CVE-2026-124275&lt;/a>&lt;/td>
+&lt;td>High, CVSS 8.0&lt;/td>
+&lt;td>JSONPath &lt;code>range&lt;/code> data race in kube-apiserver&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a href="/docs/kubernetes/patches/cve-2026-19444/">CVE-2026-19444&lt;/a>&lt;/td>
+&lt;td>Medium, CVSS 6.5&lt;/td>
+&lt;td>Windows &lt;code>kubectl cp&lt;/code> can write files outside the intended destination&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a href="/docs/kubernetes/patches/cve-2026-2270/">CVE-2026-2270&lt;/a>&lt;/td>
+&lt;td>Medium, CVSS 5.9&lt;/td>
+&lt;td>StatefulSet and ControllerRevision write access can create pods in another namespace&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>&lt;a href="/docs/kubernetes/patches/cve-2026-76654/">CVE-2026-76654&lt;/a>&lt;/td>
+&lt;td>Medium, CVSS 5.8&lt;/td>
+&lt;td>Windows kubelet subPath symlinks can expose NTLM authentication material&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;p>Active maintenance continues to cover mid-to-high severity CVEs and serious bugs that affect production stability.&lt;/p>
+&lt;h2 id="versions-that-left-the-active-window">Versions that left the active window&lt;/h2>
+&lt;p>The KLTS windows for 1.24 and 1.25 ended in 2026. Their last published releases remain downloadable:&lt;/p>
+&lt;ul>
+&lt;li>1.25: window ended 2026-10-28, last release &lt;a href="/docs/kubernetes/releases/v1.25/v1.25.16-lts.3/">v1.25.16-lts.3&lt;/a>&lt;/li>
+&lt;li>1.24: window ended 2026-07-28, last release &lt;a href="/docs/kubernetes/releases/v1.24/v1.24.17-lts.3/">v1.24.17-lts.3&lt;/a>&lt;/li>
+&lt;/ul>
+&lt;p>Earlier ended lines, including 1.16, 1.17, and 1.19 through 1.22, also stay in the &lt;a href="/docs/kubernetes/releases/">release log&lt;/a> for existing clusters. Day-to-day builds and patch verification now follow the current active set.&lt;/p>
+&lt;h2 id="subsequent-plan">Subsequent plan&lt;/h2>
+&lt;p>KLTS will keep the current policy recorded in &lt;a href="https://github.com/klts-io/kubernetes-lts/pull/292">kubernetes-lts#292&lt;/a>:&lt;/p>
+&lt;ol>
+&lt;li>After community maintenance ends, KLTS maintains a minor version for three more years by default.&lt;/li>
+&lt;li>1.18 stays in maintenance through 2027 Q2 (documented as 2027-06-30). 1.23 stays in maintenance through 2027-12-31.&lt;/li>
+&lt;li>A version leaves active maintenance when its window ends. Published LTS artifacts remain available.&lt;/li>
+&lt;li>New versions enter KLTS after official EOL.&lt;/li>
+&lt;/ol>
+&lt;h3 id="versions-that-will-enter-klts-later">Versions that will enter KLTS later&lt;/h3>
+&lt;p>1.35 through 1.38 are still maintained by the Kubernetes community. After each official EOL, KLTS will take them over with the default 3-year window.&lt;/p>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Minor&lt;/th>
+&lt;th>Official GA&lt;/th>
+&lt;th>Official EOL&lt;/th>
+&lt;th>Planned KLTS end&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>1.35&lt;/td>
+&lt;td>2025-12-17&lt;/td>
+&lt;td>2027-02-28&lt;/td>
+&lt;td>2030-02-28&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>1.36&lt;/td>
+&lt;td>2026-04-22&lt;/td>
+&lt;td>2027-06-28&lt;/td>
+&lt;td>2030-06-28&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>1.37&lt;/td>
+&lt;td>2026-08-26&lt;/td>
+&lt;td>2027-10-28&lt;/td>
+&lt;td>2030-10-28&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>1.38&lt;/td>
+&lt;td>2026-12-16&lt;/td>
+&lt;td>2028-02-28&lt;/td>
+&lt;td>2031-02-28&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h3 id="upcoming-window-end-dates">Upcoming window end dates&lt;/h3>
+&lt;p>The next planned end dates are:&lt;/p>
+&lt;ul>
+&lt;li>2027-02-28: default window for 1.26 ends; 1.35 reaches official EOL and is planned to enter KLTS&lt;/li>
+&lt;li>2027-06-30: extended window for 1.18 ends&lt;/li>
+&lt;li>2027-07-16: default window for 1.27 ends&lt;/li>
+&lt;li>2027-10-22: default window for 1.28 ends&lt;/li>
+&lt;li>2027-12-31: extended window for 1.23 ends&lt;/li>
+&lt;/ul>
+&lt;p>When a window ends, the maintenance plan and &lt;code>releases.yml&lt;/code> will be updated together. Official dates follow &lt;a href="https://kubernetes.io/releases/">Kubernetes Releases&lt;/a>.&lt;/p>
+&lt;h2 id="where-to-follow-updates">Where to follow updates&lt;/h2>
+&lt;ul>
+&lt;li>&lt;a href="/docs/maintenance-plan/">Maintenance plan&lt;/a>&lt;/li>
+&lt;li>&lt;a href="/docs/kubernetes/releases/">Kubernetes release log&lt;/a>&lt;/li>
+&lt;li>&lt;a href="/docs/kubernetes/patches/">Kubernetes patches&lt;/a>&lt;/li>
+&lt;li>&lt;a href="https://github.com/klts-io/kubernetes-lts/releases">kubernetes-lts releases&lt;/a>&lt;/li>
+&lt;/ul></description></item><item><title>Blog: Latest KLTS Kubernetes LTS Releases (April 22, 2026)</title><link>/blog/2026/04/22/latest-klts-kubernetes-lts-releases-april-22-2026/</link><pubDate>Wed, 22 Apr 2026 00:00:00 +0000</pubDate><guid>/blog/2026/04/22/latest-klts-kubernetes-lts-releases-april-22-2026/</guid><description>
 &lt;p>We have synced the latest Kubernetes LTS release information to the KLTS website. This update reflects the KLTS releases published on April 22, 2026.&lt;/p>
 &lt;h2 id="latest-releases">Latest releases&lt;/h2>
 &lt;table>

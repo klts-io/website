@@ -1,0 +1,401 @@
+<!doctype html><html lang=en class=no-js>
+<head>
+<meta charset=utf-8>
+<meta name=viewport content="width=device-width,initial-scale=1,shrink-to-fit=no">
+<meta name=generator content="Hugo 0.87.0"><meta name=ROBOTS content="INDEX, FOLLOW">
+<link rel="shortcut icon" href=/favicons/favicon.ico>
+<link rel=icon type=image/png href=/favicons/favicon-16x16.png sizes=16x16>
+<link rel=icon type=image/png href=/favicons/favicon-32x32.png sizes=32x32>
+<link rel=icon type=image/png href=/favicons/android-36x36.png sizes=36x36>
+<link rel=icon type=image/png href=/favicons/android-48x48.png sizes=48x48>
+<link rel=icon type=image/png href=/favicons/android-72x72.png sizes=72x72>
+<link rel=icon type=image/png href=/favicons/android-96x96.png sizes=96x96>
+<link rel=icon type=image/png href=/favicons/android-144x144.png sizes=144x144>
+<link rel=icon type=image/png href=/favicons/android-192x192.png sizes=192x192>
+<title>KLTS Kubernetes LTS Releases and Maintenance Plan (December 25, 2026) | KLTS.io</title>
+<meta name=description content="KLTS.io website"><meta property="og:title" content="KLTS Kubernetes LTS Releases and Maintenance Plan (December 25, 2026)">
+<meta property="og:description" content="KLTS has published the December 2026 Kubernetes LTS patchset and updated the public maintenance plan. This post summarizes the current release set, the security fixes in this round, and the windows KLTS will keep through 2027 and beyond.
+The latest artifacts are on GitHub Releases. Dates, rules, and current patch versions are on the maintenance plan.
+Current releases As of 2026-12-24, KLTS actively maintains 11 minor versions. The default window is three years after official EOL.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="/blog/2026/12/25/klts-kubernetes-lts-releases-and-maintenance-plan-december-25-2026/"><meta property="article:section" content="blog">
+<meta property="article:published_time" content="2026-12-25T00:00:00+00:00">
+<meta property="article:modified_time" content="2026-12-25T15:55:31+08:00"><meta property="og:site_name" content="KLTS.io">
+<meta itemprop=name content="KLTS Kubernetes LTS Releases and Maintenance Plan (December 25, 2026)">
+<meta itemprop=description content="KLTS has published the December 2026 Kubernetes LTS patchset and updated the public maintenance plan. This post summarizes the current release set, the security fixes in this round, and the windows KLTS will keep through 2027 and beyond.
+The latest artifacts are on GitHub Releases. Dates, rules, and current patch versions are on the maintenance plan.
+Current releases As of 2026-12-24, KLTS actively maintains 11 minor versions. The default window is three years after official EOL."><meta itemprop=datePublished content="2026-12-25T00:00:00+00:00">
+<meta itemprop=dateModified content="2026-12-25T15:55:31+08:00">
+<meta itemprop=wordCount content="699">
+<meta itemprop=keywords content><meta name=twitter:card content="summary">
+<meta name=twitter:title content="KLTS Kubernetes LTS Releases and Maintenance Plan (December 25, 2026)">
+<meta name=twitter:description content="KLTS has published the December 2026 Kubernetes LTS patchset and updated the public maintenance plan. This post summarizes the current release set, the security fixes in this round, and the windows KLTS will keep through 2027 and beyond.
+The latest artifacts are on GitHub Releases. Dates, rules, and current patch versions are on the maintenance plan.
+Current releases As of 2026-12-24, KLTS actively maintains 11 minor versions. The default window is three years after official EOL.">
+<link rel=preload href=/scss/main.min.c6c5928be51716b78e6c44331c09480ea70e8354ba1eb9057c6ae27fd4a7331b.css as=style>
+<link href=/scss/main.min.c6c5928be51716b78e6c44331c09480ea70e8354ba1eb9057c6ae27fd4a7331b.css rel=stylesheet integrity>
+<script src=https://code.jquery.com/jquery-3.5.1.min.js integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin=anonymous></script>
+<script src=https://unpkg.com/lunr@2.3.8/lunr.min.js integrity=sha384-vRQ9bDyE0Wnu+lMfm57BlYLO0/XauFuKpVsZPs7KEDwYKktWi5+Kz3MP8++DFlRY crossorigin=anonymous></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1N20419QNW"></script>
+<script>var doNotTrack=!1;if(!doNotTrack){window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date),gtag('config','G-1N20419QNW',{anonymize_ip:!1})}</script>
+</head>
+<body class="td-page td-blog">
+<header>
+<nav class="js-navbar-scroll navbar navbar-expand navbar-dark flex-column flex-md-row td-navbar">
+<a class=navbar-brand href=/>
+<span class=navbar-logo><svg id="Graph" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><g id="KLTS_-_Graph_-_Light" data-name="KLTS - Graph - Light"><path id="Secondary" d="M174.54 276.539c-23.254 5.244-46.3 13.984-70.386 26.563V249.768A322.072 322.072.0 01153.4 232.2q11.784-3.111 23.743-5.193a84.322 84.322.0 00-2.6 49.53zm54.832-100.2c-18.627-17.387-38.964-31.808-61.2-44.965L119.7 159.357c29.816 15.76 52.067 30.719 69.575 45.639a84.135 84.135.0 0140.097-28.661zm20.63-4.1c1.983-.14 3.979-.237 6-.237a83.588 83.588.0 0141.393 10.916 251.959 251.959.0 00.78-28.448 297.8 297.8.0 00-6.564-53.245L256 80.664l-16.489 9.52c6.65 24.114 10.095 45.37 10.682 65.672Q250.433 164.112 250 172.237zm-64.76 129.007q-4.648 8.227-8.758 16.752a324.529 324.529.0 00-20.49 55.6l43.21 24.947c5.824-24.5 13.469-45.93 23.455-65.437A84.3 84.3.0 01185.242 301.244zM374.19 148.9c-19 18.863-37.743 34.831-58.691 47.809a83.826 83.826.0 0122.786 42.325c25.366-15.381 47.642-34.187 69.561-55.9v-14.8zM298.741 328.308A83.582 83.582.0 01256 340q-2.149.0-4.272-.108c1.842 4.863 3.807 9.68 5.93 14.446 8.355 18.751 19.118 37.369 33 56.991l41.757-24.108c-13.306-18.382-23.351-35.46-30.908-52.419C300.542 332.644 299.63 330.478 298.741 328.308zm40.874-64.358a83.578 83.578.0 01-18.131 44.635c26.246 8.936 54.539 14.141 86.362 16.028v-48.08a284.525 284.525.0 01-57.161-9.231Q345.087 265.763 339.615 263.95z" fill="#fff" opacity=".66"/><path id="Primary" d="M256 71.426l159.846 92.287V348.287L256 440.574 96.154 348.287V163.713L256 71.426M256 16 48.154 136V376L256 496 463.846 376V136L256 16zm0 204a36 36 0 11-25.456 10.544A35.767 35.767.0 01256 220m0-48a84 84 0 1059.4 24.6A83.738 83.738.0 00256 172z" fill="#fff"/><rect id="Frame" width="512" height="512" fill="none"/></g></svg></span><span class="text-uppercase font-weight-bold">KLTS.io</span>
+</a>
+<div class="td-navbar-nav-scroll ml-md-auto" id=main_navbar>
+<ul class="navbar-nav mt-2 mt-lg-0">
+<li class="nav-item mr-4 mb-2 mb-lg-0">
+<a class=nav-link href=/about/><span>About</span></a>
+</li>
+<li class="nav-item mr-4 mb-2 mb-lg-0">
+<a class="nav-link active" href=/blog/><span class=active>Blog</span></a>
+</li>
+<li class="nav-item mr-4 mb-2 mb-lg-0">
+<a class=nav-link href=/docs/><span>Document</span></a>
+</li>
+<li class="nav-item dropdown mr-4 d-none d-lg-block">
+<a class="nav-link dropdown-toggle" href=# id=navbarDropdown role=button data-toggle=dropdown aria-haspopup=true aria-expanded=false>
+English
+</a>
+<div class=dropdown-menu aria-labelledby=navbarDropdownMenuLink>
+<a class=dropdown-item href=/zh/blog/2026/12/25/klts-kubernetes-lts-%E6%9C%80%E6%96%B0%E5%8F%91%E5%B8%83%E4%B8%8E%E5%90%8E%E7%BB%AD%E8%A7%84%E5%88%922026-%E5%B9%B4-12-%E6%9C%88-25-%E6%97%A5/>中文 Chinese</a>
+</div>
+</li>
+</ul>
+</div>
+<div class="navbar-nav d-none d-lg-block">
+<input type=search class="form-control td-search-input" placeholder="&#xf002; Search this site…" aria-label="Search this site…" autocomplete=off data-offline-search-index-json-src=/offline-search-index.f735e6a23bce87e17dd806ee58fd967e.json data-offline-search-base-href=/ data-offline-search-max-results=10>
+</div>
+</nav>
+</header>
+<div class="container-fluid td-outer">
+<div class=td-main>
+<div class="row flex-xl-nowrap">
+<aside class="col-12 col-md-3 col-xl-2 td-sidebar d-print-none">
+<div id=td-sidebar-menu class=td-sidebar__inner>
+<form class="td-sidebar__search d-flex align-items-center">
+<input type=search class="form-control td-search-input" placeholder="&#xf002; Search this site…" aria-label="Search this site…" autocomplete=off data-offline-search-index-json-src=/offline-search-index.f735e6a23bce87e17dd806ee58fd967e.json data-offline-search-base-href=/ data-offline-search-max-results=10>
+<button class="btn btn-link td-sidebar__toggle d-md-none p-0 ml-3 fas fa-bars" type=button data-toggle=collapse data-target=#td-section-nav aria-controls=td-docs-nav aria-expanded=false aria-label="Toggle section navigation">
+</button>
+</form>
+<nav class="collapse td-sidebar-nav" id=td-section-nav>
+<div class="nav-item dropdown d-block d-lg-none">
+<a class="nav-link dropdown-toggle" href=# id=navbarDropdown role=button data-toggle=dropdown aria-haspopup=true aria-expanded=false>
+English
+</a>
+<div class=dropdown-menu aria-labelledby=navbarDropdownMenuLink>
+<a class=dropdown-item href=/zh/blog/2026/12/25/klts-kubernetes-lts-%E6%9C%80%E6%96%B0%E5%8F%91%E5%B8%83%E4%B8%8E%E5%90%8E%E7%BB%AD%E8%A7%84%E5%88%922026-%E5%B9%B4-12-%E6%9C%88-25-%E6%97%A5/>中文 Chinese</a>
+</div>
+</div>
+<ul class="td-sidebar-nav__section pr-md-3 ul-0">
+<li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child active-path" id=m-blog-li>
+<a href=/blog/ class="align-left pl-0 td-sidebar-link td-sidebar-link__section tree-root" id=m-blog><span>Blog</span></a>
+<ul class=ul-1>
+<li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child active-path" id=m-blog20261225klts-kubernetes-lts-releases-and-maintenance-plan-december-25-2026-li>
+<a href=/blog/2026/12/25/klts-kubernetes-lts-releases-and-maintenance-plan-december-25-2026/ class="align-left pl-0 active td-sidebar-link td-sidebar-link__page" id=m-blog20261225klts-kubernetes-lts-releases-and-maintenance-plan-december-25-2026><span class=td-sidebar-nav-active-item>KLTS Kubernetes LTS Releases and Maintenance Plan (December 25, 2026)</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id=m-blog20260422latest-klts-kubernetes-lts-releases-april-22-2026-li>
+<a href=/blog/2026/04/22/latest-klts-kubernetes-lts-releases-april-22-2026/ class="align-left pl-0 td-sidebar-link td-sidebar-link__page" id=m-blog20260422latest-klts-kubernetes-lts-releases-april-22-2026><span>Latest KLTS Kubernetes LTS Releases (April 22, 2026)</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id=m-blog20211117official-release-of-klts-li>
+<a href=/blog/2021/11/17/official-release-of-klts/ class="align-left pl-0 td-sidebar-link td-sidebar-link__page" id=m-blog20211117official-release-of-klts><span>Official release of KLTS</span></a>
+</li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id=m-blog20211015welcome-to-the-klts-blog-li>
+<a href=/blog/2021/10/15/welcome-to-the-klts-blog/ class="align-left pl-0 td-sidebar-link td-sidebar-link__page" id=m-blog20211015welcome-to-the-klts-blog><span>Welcome to the KLTS Blog!</span></a>
+</li>
+</ul>
+</li>
+</ul>
+</nav>
+</div>
+</aside>
+<aside class="d-none d-xl-block col-xl-2 td-sidebar-toc d-print-none">
+<div class="td-page-meta ml-2 pb-1 pt-2 mb-0">
+<a href=https://github.com/klts-io/website/edit/main/content/en/blog/2026-12-25-latest-releases-and-plan/index.md target=_blank><i class="fa fa-edit fa-fw"></i> Edit this page</a>
+<a href="https://github.com/klts-io/website/new/main/content/en/blog/2026-12-25-latest-releases-and-plan/index.md?filename=change-me.md&value=---%0Atitle%3A+%22Long+Page+Title%22%0AlinkTitle%3A+%22Short+Nav+Title%22%0Aweight%3A+100%0Adescription%3A+%3E-%0A+++++Page+description+for+heading+and+indexes.%0A---%0A%0A%23%23+Heading%0A%0AEdit+this+template+to+create+your+new+page.%0A%0A%2A+Give+it+a+good+name%2C+ending+in+%60.md%60+-+e.g.+%60getting-started.md%60%0A%2A+Edit+the+%22front+matter%22+section+at+the+top+of+the+page+%28weight+controls+how+its+ordered+amongst+other+pages+in+the+same+directory%3B+lowest+number+first%29.%0A%2A+Add+a+good+commit+message+at+the+bottom+of+the+page+%28%3C80+characters%3B+use+the+extended+description+field+for+more+detail%29.%0A%2A+Create+a+new+branch+so+you+can+preview+your+new+file+and+request+a+review+via+Pull+Request.%0A" target=_blank><i class="fa fa-edit fa-fw"></i> Create child page</a>
+<a href="https://github.com/klts-io/website/issues/new?title=KLTS%20Kubernetes%20LTS%20Releases%20and%20Maintenance%20Plan%20%28December%2025,%202026%29" target=_blank><i class="fab fa-github fa-fw"></i> Create documentation issue</a>
+<a href=https://github.com/klts-io/website/issues/new target=_blank><i class="fas fa-tasks fa-fw"></i> Create project issue</a>
+<a id=print href=/blog/_print/><i class="fa fa-print fa-fw"></i> Print entire section</a>
+</div>
+<div class=td-toc><nav id=TableOfContents>
+<ul>
+<li><a href=#current-releases>Current releases</a></li>
+<li><a href=#what-shipped-in-december-2026>What shipped in December 2026</a>
+<ul>
+<li><a href=#new-lines-133-and-134>New lines: 1.33 and 1.34</a></li>
+<li><a href=#refreshed-lines-still-in-the-window>Refreshed lines still in the window</a></li>
+<li><a href=#security-fixes-in-this-round>Security fixes in this round</a></li>
+</ul>
+</li>
+<li><a href=#versions-that-left-the-active-window>Versions that left the active window</a></li>
+<li><a href=#subsequent-plan>Subsequent plan</a>
+<ul>
+<li><a href=#versions-that-will-enter-klts-later>Versions that will enter KLTS later</a></li>
+<li><a href=#upcoming-window-end-dates>Upcoming window end dates</a></li>
+</ul>
+</li>
+<li><a href=#where-to-follow-updates>Where to follow updates</a></li>
+</ul>
+</nav></div>
+</aside>
+<main class="col-12 col-md-9 col-xl-8 pl-md-5 pr-md-4" role=main>
+<div class=td-content>
+<h1>KLTS Kubernetes LTS Releases and Maintenance Plan (December 25, 2026)</h1>
+<div class="td-byline mb-4">
+<time datetime=2026-12-25 class=text-muted>Friday, December 25, 2026</time>
+</div>
+<header class=article-meta>
+<p class=reading-time><i class="fa fa-clock" aria-hidden=true></i> 4 minute read</p>
+</header>
+<p>KLTS has published the December 2026 Kubernetes LTS patchset and updated the public maintenance plan. This post summarizes the current release set, the security fixes in this round, and the windows KLTS will keep through 2027 and beyond.</p>
+<p>The latest artifacts are on <a href=https://github.com/klts-io/kubernetes-lts/releases>GitHub Releases</a>. Dates, rules, and current patch versions are on the <a href=/docs/maintenance-plan/>maintenance plan</a>.</p>
+<h2 id=current-releases>Current releases</h2>
+<p>As of 2026-12-24, KLTS actively maintains 11 minor versions. The default window is three years after official EOL. 1.18 and 1.23 are important versions with separately extended dates.</p>
+<table>
+<thead>
+<tr>
+<th>Minor</th>
+<th>Current KLTS release</th>
+<th>KLTS end</th>
+<th>Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.34</td>
+<td><a href=/docs/kubernetes/releases/v1.34/v1.34.13-lts.0/>v1.34.13-lts.0</a></td>
+<td>2029-10-27</td>
+<td>Default 3 years</td>
+</tr>
+<tr>
+<td>1.33</td>
+<td><a href=/docs/kubernetes/releases/v1.33/v1.33.13-lts.0/>v1.33.13-lts.0</a></td>
+<td>2029-06-28</td>
+<td>Default 3 years</td>
+</tr>
+<tr>
+<td>1.32</td>
+<td><a href=/docs/kubernetes/releases/v1.32/v1.32.13-lts.3/>v1.32.13-lts.3</a></td>
+<td>2029-02-28</td>
+<td>Default 3 years</td>
+</tr>
+<tr>
+<td>1.31</td>
+<td><a href=/docs/kubernetes/releases/v1.31/v1.31.14-lts.3/>v1.31.14-lts.3</a></td>
+<td>2028-11-11</td>
+<td>Default 3 years</td>
+</tr>
+<tr>
+<td>1.30</td>
+<td><a href=/docs/kubernetes/releases/v1.30/v1.30.14-lts.3/>v1.30.14-lts.3</a></td>
+<td>2028-07-15</td>
+<td>Default 3 years</td>
+</tr>
+<tr>
+<td>1.29</td>
+<td><a href=/docs/kubernetes/releases/v1.29/v1.29.15-lts.3/>v1.29.15-lts.3</a></td>
+<td>2028-02-28</td>
+<td>Default 3 years</td>
+</tr>
+<tr>
+<td>1.28</td>
+<td><a href=/docs/kubernetes/releases/v1.28/v1.28.15-lts.4/>v1.28.15-lts.4</a></td>
+<td>2027-10-22</td>
+<td>Default 3 years</td>
+</tr>
+<tr>
+<td>1.27</td>
+<td><a href=/docs/kubernetes/releases/v1.27/v1.27.16-lts.3/>v1.27.16-lts.3</a></td>
+<td>2027-07-16</td>
+<td>Default 3 years</td>
+</tr>
+<tr>
+<td>1.26</td>
+<td><a href=/docs/kubernetes/releases/v1.26/v1.26.15-lts.3/>v1.26.15-lts.3</a></td>
+<td>2027-02-28</td>
+<td>Default 3 years</td>
+</tr>
+<tr>
+<td>1.23</td>
+<td><a href=/docs/kubernetes/releases/v1.23/v1.23.17-lts.3/>v1.23.17-lts.3</a></td>
+<td>2027-12-31</td>
+<td>Extended important version</td>
+</tr>
+<tr>
+<td>1.18</td>
+<td><a href=/docs/kubernetes/releases/v1.18/v1.18.20-lts.4/>v1.18.20-lts.4</a></td>
+<td>2027-06-30</td>
+<td>Important version, maintained through 2027 Q2</td>
+</tr>
+</tbody>
+</table>
+<p>1.28 also keeps the <a href=/docs/kubernetes/releases/v1.28/v1.28.15-lts.0/>v1.28.15-lts.0</a> release line. The active set matches the <code>must: true</code> entries in <a href=https://github.com/klts-io/kubernetes-lts/blob/main/releases.yml><code>releases.yml</code></a>.</p>
+<h2 id=what-shipped-in-december-2026>What shipped in December 2026</h2>
+<p>The April 22, 2026 update covered 1.16 through 1.32. Since then, KLTS published the 2026 CVE patchset between December 22 and December 24, and added the first KLTS builds for 1.33 and 1.34.</p>
+<h3 id=new-lines-133-and-134>New lines: 1.33 and 1.34</h3>
+<ul>
+<li><a href=/docs/kubernetes/releases/v1.33/v1.33.13-lts.0/>v1.33.13-lts.0</a> is the first KLTS release of the 1.33 line. It is built with Go 1.25.11, includes the CVE-2025-1767 gitRepo path check, and carries the 2026 CVE patchset.</li>
+<li><a href=/docs/kubernetes/releases/v1.34/v1.34.13-lts.0/>v1.34.13-lts.0</a> is the first KLTS release of the 1.34 line. It is built with Go 1.26.10. Upstream v1.34.13 already contains CVE-2026-2270, CVE-2026-76654, and CVE-2026-19444; KLTS adds CVE-2025-1767, CVE-2026-126533, and CVE-2026-124275.</li>
+</ul>
+<h3 id=refreshed-lines-still-in-the-window>Refreshed lines still in the window</h3>
+<ul>
+<li>1.32, 1.31, 1.30, and 1.29 moved to <code>.lts.3</code> on top of the April builds. These lines remain on Go 1.25.9.</li>
+<li>1.28 moved to <a href=/docs/kubernetes/releases/v1.28/v1.28.15-lts.4/>v1.28.15-lts.4</a> and keeps the scheduler volume binding fix from the previous KLTS release.</li>
+<li>1.27, 1.26, 1.23, and 1.18 received the same 2026 CVE patchset. 1.18 and 1.23 continue as the two extended important versions.</li>
+</ul>
+<h3 id=security-fixes-in-this-round>Security fixes in this round</h3>
+<table>
+<thead>
+<tr>
+<th>CVE</th>
+<th>Severity</th>
+<th>What it affects</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href=/docs/kubernetes/patches/cve-2026-126533/>CVE-2026-126533</a></td>
+<td>High, CVSS 8.8</td>
+<td>Crafted owner references can disclose the garbage collector service account token</td>
+</tr>
+<tr>
+<td><a href=/docs/kubernetes/patches/cve-2026-124275/>CVE-2026-124275</a></td>
+<td>High, CVSS 8.0</td>
+<td>JSONPath <code>range</code> data race in kube-apiserver</td>
+</tr>
+<tr>
+<td><a href=/docs/kubernetes/patches/cve-2026-19444/>CVE-2026-19444</a></td>
+<td>Medium, CVSS 6.5</td>
+<td>Windows <code>kubectl cp</code> can write files outside the intended destination</td>
+</tr>
+<tr>
+<td><a href=/docs/kubernetes/patches/cve-2026-2270/>CVE-2026-2270</a></td>
+<td>Medium, CVSS 5.9</td>
+<td>StatefulSet and ControllerRevision write access can create pods in another namespace</td>
+</tr>
+<tr>
+<td><a href=/docs/kubernetes/patches/cve-2026-76654/>CVE-2026-76654</a></td>
+<td>Medium, CVSS 5.8</td>
+<td>Windows kubelet subPath symlinks can expose NTLM authentication material</td>
+</tr>
+</tbody>
+</table>
+<p>Active maintenance continues to cover mid-to-high severity CVEs and serious bugs that affect production stability.</p>
+<h2 id=versions-that-left-the-active-window>Versions that left the active window</h2>
+<p>The KLTS windows for 1.24 and 1.25 ended in 2026. Their last published releases remain downloadable:</p>
+<ul>
+<li>1.25: window ended 2026-10-28, last release <a href=/docs/kubernetes/releases/v1.25/v1.25.16-lts.3/>v1.25.16-lts.3</a></li>
+<li>1.24: window ended 2026-07-28, last release <a href=/docs/kubernetes/releases/v1.24/v1.24.17-lts.3/>v1.24.17-lts.3</a></li>
+</ul>
+<p>Earlier ended lines, including 1.16, 1.17, and 1.19 through 1.22, also stay in the <a href=/docs/kubernetes/releases/>release log</a> for existing clusters. Day-to-day builds and patch verification now follow the current active set.</p>
+<h2 id=subsequent-plan>Subsequent plan</h2>
+<p>KLTS will keep the current policy recorded in <a href=https://github.com/klts-io/kubernetes-lts/pull/292>kubernetes-lts#292</a>:</p>
+<ol>
+<li>After community maintenance ends, KLTS maintains a minor version for three more years by default.</li>
+<li>1.18 stays in maintenance through 2027 Q2 (documented as 2027-06-30). 1.23 stays in maintenance through 2027-12-31.</li>
+<li>A version leaves active maintenance when its window ends. Published LTS artifacts remain available.</li>
+<li>New versions enter KLTS after official EOL.</li>
+</ol>
+<h3 id=versions-that-will-enter-klts-later>Versions that will enter KLTS later</h3>
+<p>1.35 through 1.38 are still maintained by the Kubernetes community. After each official EOL, KLTS will take them over with the default 3-year window.</p>
+<table>
+<thead>
+<tr>
+<th>Minor</th>
+<th>Official GA</th>
+<th>Official EOL</th>
+<th>Planned KLTS end</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.35</td>
+<td>2025-12-17</td>
+<td>2027-02-28</td>
+<td>2030-02-28</td>
+</tr>
+<tr>
+<td>1.36</td>
+<td>2026-04-22</td>
+<td>2027-06-28</td>
+<td>2030-06-28</td>
+</tr>
+<tr>
+<td>1.37</td>
+<td>2026-08-26</td>
+<td>2027-10-28</td>
+<td>2030-10-28</td>
+</tr>
+<tr>
+<td>1.38</td>
+<td>2026-12-16</td>
+<td>2028-02-28</td>
+<td>2031-02-28</td>
+</tr>
+</tbody>
+</table>
+<h3 id=upcoming-window-end-dates>Upcoming window end dates</h3>
+<p>The next planned end dates are:</p>
+<ul>
+<li>2027-02-28: default window for 1.26 ends; 1.35 reaches official EOL and is planned to enter KLTS</li>
+<li>2027-06-30: extended window for 1.18 ends</li>
+<li>2027-07-16: default window for 1.27 ends</li>
+<li>2027-10-22: default window for 1.28 ends</li>
+<li>2027-12-31: extended window for 1.23 ends</li>
+</ul>
+<p>When a window ends, the maintenance plan and <code>releases.yml</code> will be updated together. Official dates follow <a href=https://kubernetes.io/releases/>Kubernetes Releases</a>.</p>
+<h2 id=where-to-follow-updates>Where to follow updates</h2>
+<ul>
+<li><a href=/docs/maintenance-plan/>Maintenance plan</a></li>
+<li><a href=/docs/kubernetes/releases/>Kubernetes release log</a></li>
+<li><a href=/docs/kubernetes/patches/>Kubernetes patches</a></li>
+<li><a href=https://github.com/klts-io/kubernetes-lts/releases>kubernetes-lts releases</a></li>
+</ul>
+<ul class="list-unstyled d-flex justify-content-between align-items-center mb-0 pt-5">
+<li>
+<a href=/blog/2026/04/22/latest-klts-kubernetes-lts-releases-april-22-2026/ aria-label="Previous - Latest KLTS Kubernetes LTS Releases (April 22, 2026)" class="btn btn-primary"><span class=mr-1>←</span> Previous</a>
+</li>
+<a class="btn btn-primary disabled">Next <span class=ml-1>→</span></a>
+</li>
+</ul>
+</div>
+</main>
+</div>
+</div>
+<footer class="bg-dark py-5 row d-print-none">
+<div class="container-fluid mx-sm-5">
+<div class=row>
+<div class="col-6 col-sm-4 text-xs-center order-sm-2">
+</div>
+<div class="col-6 col-sm-4 text-right text-xs-center order-sm-3">
+<ul class="list-inline mb-0">
+<li class="list-inline-item mx-2 h3" data-toggle=tooltip data-placement=top title=GitHub aria-label=GitHub>
+<a class=text-white target=_blank rel=noopener href=https://github.com/klts-io aria-label=GitHub>
+<i class="fab fa-github"></i>
+</a>
+</li>
+<li class="list-inline-item mx-2 h3" data-toggle=tooltip data-placement=top title=Slack aria-label=Slack>
+<a class=text-white target=_blank rel=noopener href=https://klts.slack.com aria-label=Slack>
+<i class="fab fa-slack"></i>
+</a>
+</li>
+<li class="list-inline-item mx-2 h3" data-toggle=tooltip data-placement=top title="Developer mailing list" aria-label="Developer mailing list">
+<a class=text-white target=_blank rel=noopener href=mailto:klts-io@googlegroups.com aria-label="Developer mailing list">
+<i class="fa fa-envelope"></i>
+</a>
+</li>
+</ul>
+</div>
+<div class="col-12 col-sm-4 text-center py-2 order-sm-2">
+<small class=text-white>&copy; 2026 The KLTS.io Authors All Rights Reserved</small>
+<p class=mt-2><a href=/about/>About KLTS</a></p>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<script src=https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js integrity=sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN crossorigin=anonymous></script>
+<script src=https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.min.js integrity=sha384-+YQ4JLhjyBLPDQt//I+STsc9iw4uQqACwlvpslubQzn4u2UU2UFM80nGisd026JF crossorigin=anonymous></script>
+<script src=/js/main.min.3b172c13b62c2bea8b1c9d2599cddc8cf89718a92d792c680871c81ba43d8c85.js integrity="sha256-OxcsE7YsK+qLHJ0lmc3cjPiXGKkteSxoCHHIG6Q9jIU=" crossorigin=anonymous></script>
+</body>
+</html>
